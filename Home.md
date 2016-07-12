@@ -56,6 +56,9 @@ where `'myServerMessage'` defines what event is fired. It's quite similar to 4. 
 ### 5. handlerServerMessages
 Same schema as 3., triggered by the `socket` send from the server. Similar to 3.
 
+## jQuery
+jQuery is used to drive the four-digit clock with date, and to show/hide the login/input bar.
+
 ## server app (server.js)
 I used node.js, socket.io express.io. 
 
