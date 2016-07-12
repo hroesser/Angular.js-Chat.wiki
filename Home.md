@@ -25,19 +25,27 @@ angular.module('chatApp', [
 I designed two directives: 
  - speaker
  - user
-See description in the overview in the right bar
+
+See the description in the overview in the right panel.
+
 Nevertheless, further directives would make pretty much sense here. For example the input/loginbar which is yet seperated and set on/off by jQuery. You can unify them in a single directive. 
 
-## services
+## services (ang.services.js)
 I designed four Services
- - soundService 
- - userService
+
+### 1. soundService 
+looking at the code it should be self-explaining. No rocket-science. Extensible, for example if you decide to apply additional chat sounds for different events.
+
+### 2. userService
+most likely the most important Service here. You get a mess when trying to code it in your main controller. Login status, Username, is-Private, who-he-is-private-to is handled here. 
+
+
+
  - handlerChatMessages
  - handlerServerMessages
  - handlerUserlist
 
 ###
 
-## issues
 
 ## server app
