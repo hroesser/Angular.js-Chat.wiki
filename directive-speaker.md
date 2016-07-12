@@ -1,5 +1,10 @@
-
 ### Directive speaker
+
+play sound
+![play state](screenshots/wiki/speaker-play.png)
+muted sound
+![play state](screenshots/wiki/speaker-play.png)
+
 The app features a HTML5 audio player for a single chatsound:
 ```html
 <audio id="chatAudio" width="1" height="1">
