@@ -14,7 +14,7 @@ The app features a HTML5 audio player for a single chatsound:
 	Your browser does not support HTML5 audio.
 </audio>
 ```
-the sound can be set off by a directive (ang.direvtives.js):
+the sound can be set off by a directive (ang.directives.js):
 ```html
 <!-- 
 *** Directive 'speaker'
@@ -77,5 +77,6 @@ and THIS finally calls the main ctrl fn.
 ```javascript
 $scope.toggleSound = function(switchTo) {
 	soundService.toggleSoundState(switchTo);
-}```
+}
+```
 which drives the sound service. In the sound service it's set whether to play chat sound or not
