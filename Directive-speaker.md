@@ -1,4 +1,3 @@
-
 ### Directive speaker
 The app features a HTML5 audio player for a single chatsound:
 ```html
