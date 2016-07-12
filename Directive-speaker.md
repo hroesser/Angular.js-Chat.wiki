@@ -1,4 +1,12 @@
 ### Directive speaker
+
+visual appearance
+
+![muted sound](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/speaker-mute.png)
+muted
+![play sound](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/speaker-play.png)
+play
+
 The app features a HTML5 audio player for a single chatsound:
 ```html
 <audio id="chatAudio" width="1" height="1">
