@@ -42,7 +42,7 @@ The user clicks the user-item he wants to chat privatly with (PM):
 
 PM state
 
-to discard PM, he clicks again. The item changes to normal state. The <input> prefix disappears.
+to discard PM, he clicks again. The item changes to normal state. The `<input>` prefix disappears.
 
 Definition in HTML:
 ```html
