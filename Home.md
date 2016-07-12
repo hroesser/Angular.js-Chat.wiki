@@ -38,18 +38,30 @@ Nevertheless, further directives would make pretty much sense here. For example 
 I designed four Services
 
 ### 1. soundService 
-looking at the code it should be self-explaining. No rocket-science. Extensible, for example if you decide to apply additional chat sounds for different events.
+Looking at the code it should be self-explaining. No rocket-science. Extensible, for example if you decide to apply additional chat sounds for different events.
 
 ### 2. userService
-most likely the most important Service here. You get a mess when trying to code it in your main controller. Login status, Username, is-Private, who-he-is-private-to is handled here. 
+Most likely the most important Service here. You get a mess when trying to code it in your main controller. _Login status, Username, is-Private, who-he-is-private-to_ is handled here. 
+
+### 3. handlerChatMessages
+To keep my main controller as clean as possible, I coded a handler for the chat messages as service. The chat messages are sent from the server by socket:
+```javascript
+socket.on('myServerMessage', function (message) { 
+  //... action here
+}
+```
+where `'myServerMessage'` defines what event is fired. 
 
 
+are put out at once to the frontend by a single `$scope` variable. In a future version, I would like to `append()` every chat message to the bottom and animate it. 
 
- - handlerChatMessages
- - handlerServerMessages
- - handlerUserlist
-
-###
-
+### 4. handlerServerMessages
+### 5. handlerServerMessages
+Same schema as 3., triggered by the `socket` send from the server. Similar to `handlerChatMessages`
 
 ## server app
+I used node.js, socket.io express.io. 
+
+
+Hermann Rösser (c) 2016
+License: the MIT license 
