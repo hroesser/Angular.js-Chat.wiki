@@ -21,8 +21,45 @@ the sound can be set off by a directive:
 <div speaker callback-controller="toggleSound(switchTo)" sound="{{soundInit}}" ></div>
 ```
 script code:
+```javascript
+//	<div speaker callback-controller="toggleSound(switchTo)" sound="on" ></div>
+.directive('speaker', function()	{
+	return {
+	    restrict: 'A',
+	   	link: link,
+		scope: { 
+			callCtrlFn: '&callbackController'
+		},
+		template: '<div class="sound" >'
+				+'<span id="speaker" ng-click="toggleSnd()" class="sound-on" title="mute"></span>'
+				+'</div>',
 
+	}   
+	function link( scope, elem, attrs ) {
+	    scope.toggleSnd  = function() {
+			//	call the main controller d-on t object
+			var rootElem 	= elem;
+			var mySpan 		= rootElem.children(0).children(0) ; // fetches <span id="speaker" ..>
+			var curClass 	= mySpan.attr("class");  // should 'sound-on" 'YUP
+			var curSoundState = rootElem.attr("sound");  // !! not from <span>  
 
+			if (curSoundState == 'on')	{	// Muting
+				mySpan.attr('class','sound-off') ;
+				mySpan.attr('title','play') ;
+				rootElem.attr('sound','off');
+				scope.callCtrlFn( {switchTo: 'mute' });  // call callback fn in <div speaker> which calls ctrl. fn
+				console.log('## dir: togl sound OFF cc '+ curClass  + ' st '  + curSoundState	);
+			} else {
+				mySpan.attr('class','sound-on') ;	// sw. Sound ON 
+				mySpan.attr('title','mute') ;
+				rootElem.attr('sound','on');
+				scope.callCtrlFn( {switchTo: 'play' });
+ 				console.log('## dir: togl sound ON cc '+ curClass  + ' st  ' + curSoundState	);
+			}
+	    }
+    }
+})
+```
 
 ## services
 
