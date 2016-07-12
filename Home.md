@@ -4,7 +4,9 @@
 Angular.js-Chat is a HTML5 app based on Angular.js, node.js and socket.io. The Frontend is _not_ responsive and supports newer, HTML5-ready Browsers
 
 ## application layout
-the App `chatApp` definition tries to obey the Angular Style Guide not to pollute the global variables namespace. 
+the App `chatApp` definition tries to obey the
+[Angular1 Style guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md) by johnpapa
+not to pollute the global variables namespace. If you're new to Ang1 or Ang2, be sure to obey it! It makes maintenance and teamwork much easier.
 
 ```javascript
 angular.module('chatApp', [
