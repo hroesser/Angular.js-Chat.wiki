@@ -72,3 +72,4 @@ $scope.toggleSound = function(switchTo) {
 	soundService.toggleSoundState(switchTo);
 }```
 which drives the sound service. In the sound service it's set whether to play chat sound or not
+
