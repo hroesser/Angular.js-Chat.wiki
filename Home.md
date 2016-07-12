@@ -18,6 +18,11 @@ The app features a HTML5 audio player for a single chatsound:
 ```
 the sound can be set off by a directive:
 ```html
+<!-- 
+*** Directive 'speaker'
+*** toggles chat sound on/off, changes visual appearance
+*** see 'ang.directives.js'
+-->
 <div speaker callback-controller="toggleSound(switchTo)" sound="{{soundInit}}" ></div>
 ```
 script code:
@@ -60,6 +65,22 @@ script code:
     }
 })
 ```
+In the link fn. the style of the speaker symbol changes instantly. The interesting part is the callback Ctrl:
+```javascript
+scope: { 
+	callCtrlFn: '&callbackController'
+}
+```
+it calls the fn `toggleSound(switchTo)` in `index.html` (this part is so often misunderstood): 
+```html
+<div speaker callback-controller="toggleSound(switchTo)" sound="{{soundInit}}" ></div>
+```
+and THIS finally calls the main ctrl fn.
+```javascript
+$scope.toggleSound = function(switchTo) {
+	soundService.toggleSoundState(switchTo);
+}```
+which drives the sound service. In the sound service it's set whether to play chat sound or not
 
 ## services
 
