@@ -32,16 +32,17 @@ the directive "user" has multiple functionality (ang.directives.js)
 
 the user itself
 
-
 ![normal](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/user-norm.png)
 
-normal state
+other user, normal state
 
-The user clicks the user item he wants to chat privatly with (PM): 
+The user clicks the user-item he wants to chat privatly with (PM): 
 
 ![normal](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/user-pn.png)
 
 PM state
+
+to discard PM, he clicks again. The item changes to normal state. The <input> prefix disappears.
 
 Definition in HTML:
 ```html
