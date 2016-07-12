@@ -1,5 +1,5 @@
 ### Directive divUser
-the directive "user" has multiple functionality
+the directive "user" has multiple functionality (ang.services.js) 
 
 ```javascript
 // <chatter div-user user="user"  callback-controller="togglePm(name,state,index)"   ></chatter>
@@ -26,3 +26,51 @@ the directive "user" has multiple functionality
 
     }
 })``` 
+
+![self](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/user-self.png)
+
+the user itself
+
+
+![normal](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/user-norm.png)
+
+normal state
+
+The user clicks the user item he wants to chat privatly with (PM): 
+
+![normal](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/user-pn.png)
+
+PM state
+
+Definition in HTML:
+```html
+<chatter div-user user="user"  callback-controller="togglePm(name,state,index)"   ></chatter>
+```
+
+The directive is set to "attribute" which you can see above: `div-user`. The default appearance is set in the `template` property. 
+When clicked, the appearance changes by Style changes. The callback fn `toggleState` is just for the directive itself. Via scope.callCtrl the connection to 
+our main Ctrl is made: 
+
+callCtrl: '&callbackController',
+```html
+<chatter div-user user="user"  callback-controller="togglePm(name,state,index)"   ></chatter>
+```
+`togglePm()` finally is the main Ctrl fn triggered here:
+
+```html
+// called by Directive 'divUser'
+$scope.togglePm = function(user,state,index )	{
+	handlerUserlist.toggleUserState(index,state,user);
+	var userState = handlerUserlist.getUserByIndex(index);
+
+	// change style an property for the participant the user starts/ends PM 
+	$scope.participants.users[index].state = userState.state;
+	if (userState.state == 'privateTo')  {
+		// Prefix in <input> bar
+		$scope.privateMessageTo = userState.name + ': ';
+	}	else	 {
+		$scope.privateMessageTo = '';
+	}
+}
+```
+you see here our service `handlerUserlist` which is called. 
