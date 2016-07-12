@@ -25,7 +25,8 @@ the directive "user" has multiple functionality (ang.services.js)
 	    }
 
     }
-})``` 
+})
+``` 
 
 ![self](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/user-self.png)
 
@@ -74,3 +75,5 @@ $scope.togglePm = function(user,state,index )	{
 }
 ```
 you see here our service `handlerUserlist` which is called. 
+
+
