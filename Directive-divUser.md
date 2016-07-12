@@ -1,5 +1,5 @@
 ### Directive divUser
-the directive "user" has multiple functionality (ang.services.js) 
+the directive "user" has multiple functionality (ang.directives.js) 
 
 ```javascript
 // <chatter div-user user="user"  callback-controller="togglePm(name,state,index)"   ></chatter>
