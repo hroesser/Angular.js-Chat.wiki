@@ -60,10 +60,9 @@ Same schema as 3., triggered by the `socket` send from the server. Similar to 3.
 jQuery is used to drive the four-digit clock with date, and to show/hide the login/input bar.
 
 ## server app (server.js)
-I used node.js, socket.io express.io. 
+I used `node.js, socket.io express.io`. 
 
-The interesting part might be the obj. `validChatUsers`. The app requries a valid unused chatname, no login.
-By connection of a client the obj. just stores the socket in a property which is simply the username. This is important, to be able to fire custom, private messages:
+The interesting part might be the obj. `validChatUsers`. The app requries a valid unused chatname as login, no pwd. By connection of a client the obj. just stores the socket in a property which is simply the username. This is important, to be able to fire custom, private messages:
 
 ```javascript
 validChatUsers[chatName] = socket;
