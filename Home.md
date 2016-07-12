@@ -3,7 +3,7 @@
 ![Angular.js Chat](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/screen.jpg) 
 
 ## general
-Angular.js-Chat is a HTML5 app based on Angular.js, node.js and socket.io. The Frontend is _not_ responsive and supports newer, HTML5-ready Browsers
+Angular.js-Chat is a HTML5 app based on Angular.js, node.js and socket.io. The Frontend is _not_ responsive and supports newer, HTML5-ready Browsers.
 
 ## application layout
 the App `chatApp` definition tries to obey the
@@ -17,7 +17,6 @@ angular.module('chatApp', [
 	'chatApp.sockethelper',
 	'chatApp.services',
 	'chatApp.helpers',
-
 	'chatApp.filters',
 	'chatApp.directives',
 	  //'ngRoute',
@@ -25,14 +24,15 @@ angular.module('chatApp', [
 	'btford.socket-io'
 ]);
 ```
-## directives
-I designed two directives: 
+## directives (ang.directives.js)
+The most discussed and, sometimes quite hard to understand parts of Angular might directives.
+I designed two: 
  - speaker
  - user
 
-See the description in the overview in the right panel.
+See the detailed description in the overview in the right panel.
 
-Nevertheless, further directives would make pretty much sense here. For example the input/loginbar which is yet seperated and set on/off by jQuery. You can unify them in a single directive. 
+Nevertheless, further directives would make pretty much sense here. For example the input/loginbar, together with the buttons, which is yet seperated and set on/off by jQuery. You can unify them in a single directive. 
 
 ## services (ang.services.js)
 I designed four Services
@@ -56,7 +56,7 @@ where `'myServerMessage'` defines what event is fired. It's quite similar to 4. 
 ### 5. handlerServerMessages
 Same schema as 3., triggered by the `socket` send from the server. Similar to 3.
 
-## server app
+## server app (server.js)
 I used node.js, socket.io express.io. 
 
 The interesting part might be the obj. `validChatUsers`. The app requries a valid unused chatname, no login.
