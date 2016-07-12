@@ -64,7 +64,7 @@ $scope.togglePm = function(user,state,index )	{
 	handlerUserlist.toggleUserState(index,state,user);
 	var userState = handlerUserlist.getUserByIndex(index);
 
-	// change style an property for the participant the user starts/ends PM 
+	// change style and property for the participant the user starts/ends PM with
 	$scope.participants.users[index].state = userState.state;
 	if (userState.state == 'privateTo')  {
 		// Prefix in <input> bar
@@ -74,6 +74,13 @@ $scope.togglePm = function(user,state,index )	{
 	}
 }
 ```
-you see here our service `handlerUserlist` which is called. 
+you see here our service `handlerUserlist` which is called. It triggers further actions:
 
+For private message, the Prefix for the `<input>` bar is set to the desired user in orange. 
 
+![input bar](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/input-prefix.png) 
+
+The recipient gets this Prefix in the main chat line heap:
+![output prefix](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/output-prefix.png) 
+
+The user itself gets also an orange prefix in the chat line heap. 
