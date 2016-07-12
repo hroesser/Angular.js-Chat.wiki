@@ -50,18 +50,21 @@ socket.on('myServerMessage', function (message) {
   //... action here
 }
 ```
-where `'myServerMessage'` defines what event is fired. 
-
-
-are put out at once to the frontend by a single `$scope` variable. In a future version, I would like to `append()` every chat message to the bottom and animate it. 
+where `'myServerMessage'` defines what event is fired. It's quite similar to 4. and 5. The chat messages are put out at once to the frontend to a single `$scope` variable. In a future version, I would like to `append()` every chat message to the bottom and animate it. 
 
 ### 4. handlerServerMessages
 ### 5. handlerServerMessages
-Same schema as 3., triggered by the `socket` send from the server. Similar to `handlerChatMessages`
+Same schema as 3., triggered by the `socket` send from the server. Similar to 3.
 
 ## server app
 I used node.js, socket.io express.io. 
 
+The interesting part might be the obj. `validChatUsers`. The app requries a valid unused chatname, no login.
+By connection of a client the obj. just stores the socket in a property which is simply the username. This is important, to be able to fire custom, private messages:
+
+```javascript
+validChatUsers[chatName] = socket;
+```
 
 Hermann Rösser (c) 2016
 License: the MIT license 
