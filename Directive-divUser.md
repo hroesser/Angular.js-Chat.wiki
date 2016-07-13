@@ -82,8 +82,10 @@ For private message, the Prefix for the `<input>` bar is set to the desired user
 ![input bar](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/input-prefix.png) 
 
 The recipient gets this Prefix in the main chat line heap:
+
 ![output prefix](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/output-to-prefix.png) 
 
-The user who sends PM gets also an orange prefix in the chat line heap. 
+The user who sends PM gets also an orange prefix in the chat line heap:
+
 ![output prefix](https://github.com/hroesser/Angular.js-Chat/blob/master/screenshots/wiki/output-prefix.png) 
 
