@@ -23,6 +23,8 @@ the sound can be set off by a directive (ang.directives.js):
 -->
 <div speaker callback-controller="toggleSound(switchTo)" sound="{{soundInit}}" ></div>
 ```
+where `sound="{{soundInit}}"` determines the default val (on/off). It cant simply be set by $scope from main ctrl.
+
 script code:
 ```javascript
 //	<div speaker callback-controller="toggleSound(switchTo)" sound="on" ></div>
