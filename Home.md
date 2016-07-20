@@ -69,4 +69,4 @@ validChatUsers[chatName] = socket;
 ```
 
 Hermann Rösser (c) 2016
-License: the MIT license 
+the MIT license 
