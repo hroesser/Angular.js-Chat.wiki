@@ -32,7 +32,7 @@ I designed two:
 
 See the detailed description in the overview in the right panel.
 
-Nevertheless, further directives would make pretty much sense here. For example the input/loginbar, together with the buttons, which is yet seperated and set on/off by jQuery. You can unify them in a single directive. 
+Nevertheless, further directives would make sense here. For example the input/loginbar, together with the buttons, which is yet seperated and set on/off by jQuery. You can unify them in a single directive. 
 
 ## services (ang.services.js)
 I designed four Services
@@ -62,7 +62,7 @@ jQuery is used to drive the four-digit clock with date, and to show/hide the log
 ## server app (server.js)
 I used `node.js, socket.io express.io`. 
 
-The interesting part might be the obj. `validChatUsers`. The app requries a valid unused chatname as login, no pwd. By connection of a client the obj. just stores the socket in a property which is simply the username. This is important, to be able to fire custom, private messages:
+The interesting part might be the obj. `validChatUsers`. The app requries a valid unused chatname as login, no pwd. By connection of a client the obj. just stores the socket in a property which is simply the username. This is important, to be able to fire custom, private messages through this socket:
 
 ```javascript
 validChatUsers[chatName] = socket;
