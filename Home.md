@@ -25,7 +25,7 @@ angular.module('chatApp', [
 ]);
 ```
 ## directives (ang.directives.js)
-The most discussed and, sometimes quite hard to understand parts of Angular might directives.
+The most discussed and, sometimes quite hard to understand parts of Angular might be directives.
 I designed two: 
  - [speaker](https://github.com/hroesser/Angular.js-Chat/wiki/Directive-speaker) 
  - [divUser](https://github.com/hroesser/Angular.js-Chat/wiki/Directive-divUser) 
